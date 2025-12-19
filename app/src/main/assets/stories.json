@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1",
+    "title": "Si Kancil & Mentimun",
+    "themeColor": "#DCFCE7",
+    "coverImage": "kancil_cover.png",
+    "pages": [
+      {
+        "text": "Pada suatu hari yang cerah, Kancil sedang berjalan-jalan di pinggir hutan. Perutnya terasa sangat lapar.",
+        "image": "kancil_1.png"
+      },
+      {
+        "text": "Kancil melihat kebun Pak Tani yang penuh dengan mentimun segar. 'Wah, lezat sekali!' pikir Kancil.",
+        "image": "kancil_2.png"
+      },
+      {
+        "text": "Pak Tani senang dengan kejujuran Kancil dan memberinya mentimun yang banyak.",
+        "image": "kancil_3.png"
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "title": "Petualangan ke Bulan",
+    "themeColor": "#E0E7FF",
+    "coverImage": "space_cover.png",
+    "pages": [
+      {
+        "text": "Budi bermimpi menjadi seorang astronaut. Setiap malam ia menatap bulan dari jendela kamarnya.",
+        "image": "space_1.png"
+      },
+      {
+        "text": "Dalam mimpinya, ia menaiki roket besar. 3... 2... 1... Meluncur!",
+        "image": "space_2.png"
+      },
+      {
+        "text": "Budi mendarat di bulan. Ia melompat-lompat tinggi sekali seperti kangguru.",
+        "image": "space_3.png"
+      }
+    ]
+  }
+]

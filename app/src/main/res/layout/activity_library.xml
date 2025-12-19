@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F0F9FF"
+    android:padding="16dp">
+
+    <!-- Header dengan Tombol Aksi -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="24dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="📚 Dunia Cerita"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#0284C7"/>
+
+        <!-- Tombol Share -->
+        <ImageButton
+            android:id="@+id/btnShareApp"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@android:drawable/ic_menu_share"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Share App"
+            android:layout_marginEnd="12dp"/>
+
+        <!-- Tombol Rate -->
+        <ImageButton
+            android:id="@+id/btnRateApp"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@android:drawable/star_big_on"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Rate App"/>
+
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+</LinearLayout>
